@@ -1,0 +1,72 @@
+{
+	"pages": [
+		{
+			"path": "pages/login/login",
+			"style": { "navigationBarTitleText": "记账系统" }
+		},
+		{
+			"path": "pages/dashboard/dashboard",
+			"style": { "navigationBarTitleText": "仪表盘" }
+		},
+		{
+			"path": "pages/bills/bills",
+			"style": { "navigationBarTitleText": "账单管理" }
+		},
+		{
+			"path": "pages/bill-form/bill-form",
+			"style": { "navigationBarTitleText": "新增账单" }
+		},
+		{
+			"path": "pages/stats/stats",
+			"style": { "navigationBarTitleText": "统计报表" }
+		},
+		{
+			"path": "pages/mine/mine",
+			"style": { "navigationBarTitleText": "我的" }
+		},
+		{
+			"path": "pages/change-pwd/change-pwd",
+			"style": { "navigationBarTitleText": "修改密码" }
+		},
+		{
+			"path": "pages/admin-users/admin-users",
+			"style": { "navigationBarTitleText": "用户管理" }
+		}
+	],
+	"tabBar": {
+		"color": "#999",
+		"selectedColor": "#409eff",
+		"list": [
+			{
+				"pagePath": "pages/dashboard/dashboard",
+				"text": "仪表盘",
+				"iconPath": "static/tab-dashboard.png",
+				"selectedIconPath": "static/tab-dashboard.png"
+			},
+			{
+				"pagePath": "pages/bills/bills",
+				"text": "账单",
+				"iconPath": "static/tab-bills.png",
+				"selectedIconPath": "static/tab-bills.png"
+			},
+			{
+				"pagePath": "pages/stats/stats",
+				"text": "统计",
+				"iconPath": "static/tab-stats.png",
+				"selectedIconPath": "static/tab-stats.png"
+			},
+			{
+				"pagePath": "pages/mine/mine",
+				"text": "我的",
+				"iconPath": "static/tab-mine.png",
+				"selectedIconPath": "static/tab-mine.png"
+			}
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "记账系统",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	}
+}
